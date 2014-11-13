@@ -31,7 +31,3 @@ Instalación
     Puesta en producción
 
 Equipo técnico
-
-Datos.gov.py es un componente clave del trabajo del Gobierno Abierto orientado a la Transparencia, el cual está desarrollado por la Secretaría Nacional de TICS (SENATICs), con el apoyo del Programa Democracia y Gobernabilidad (PDG), con fondos de USAID, y ejecutado por CEAMSO.
-
-Las personas trabajando en el catálogo son: Javier Quiñonez (SENATICs), Andrés Ortiz (SENATICs), Juan Pane (PDG), Rodrigo Parra (PDG).

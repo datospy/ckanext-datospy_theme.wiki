@@ -1,6 +1,8 @@
 ## Bienvenidos a la Wiki del proyecto datospy
 
-Este proyecto corresponde a las extensiones desarrolladas para el Catálogo de Datos Abiertos de la Sociedad Civil del Paraguay. URL http://datos.org.py
+Este proyecto corresponde a las extensiones desarrolladas para el Catálogo de Datos Abiertos de la Sociedad Civil del Paraguay. URL [http://datos.org.py](http://datos.org.py)
+
+Este tutorial esta basado en el tutorial de datos.gov.py. URL [https://github.com/SENATICS/ckanext-opendatagovpy/wiki](https://github.com/SENATICS/ckanext-opendatagovpy/wiki)
 
 ## datos.org.py
 
@@ -8,25 +10,25 @@ Este proyecto corresponde a las extensiones desarrolladas para el Catálogo de D
 
 Extensiones
 
-Actualmente se cuenta con las siguientes extensiones:
+## Actualmente se cuenta con las siguientes extensiones:
 
-    Nube de tags
-    Metadatos adicionales
-    Autorización en CKAN
-    Harvester
-    Text_preview
-    recline_preview
-    datastore
-    disqus
-    harvest
-    ckan_harvest
-    pdf_preview
-    resource_proxy
-    stats
-    googleanalytics
+* [Nube de tags](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Integraci%C3%B3n-de-nube-de-etiquetas-con-CKAN)
+* [Metadatos adicionales](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Definici%C3%B3n-de-campos-adicionales-para-Conjuntos-de-Datos-y-Recursos-CKAN)
+* [Autorización en CKAN](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Configuraci%C3%B3n-de-la-autorizaci%C3%B3n-en-CKAN)
+* Harvester
+* Text_preview
+* recline_preview
+* datastore
+* disqus
+* harvest
+* ckan_harvest
+* pdf_preview
+* resource_proxy
+* stats
+* googleanalytics
 
-Instalación
+## Instalación
 
-    Puesta en producción
+Puesta en producción
 
-Equipo técnico
+## Equipo técnico

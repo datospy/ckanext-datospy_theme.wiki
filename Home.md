@@ -27,7 +27,6 @@ Actualmente se cuenta con las siguientes extensiones:
 
 Instalación
 
-    Instalación en un entorno de desarrollo
     Puesta en producción
 
 Equipo técnico

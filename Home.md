@@ -1,16 +1,16 @@
-## Bienvenidos a la Wiki del proyecto datospy
+### Bienvenidos a la Wiki del proyecto datospy
 
 Este proyecto corresponde a las extensiones desarrolladas para el Catálogo de Datos Abiertos de la Sociedad Civil del Paraguay. URL [http://datos.org.py](http://datos.org.py)
 
 Este tutorial esta basado en el tutorial de datos.gov.py. URL [https://github.com/SENATICS/ckanext-opendatagovpy/wiki](https://github.com/SENATICS/ckanext-opendatagovpy/wiki)
 
-## datos.org.py
+### datos.org.py
 
 --agregar descripción del proyecto--
 
-Extensiones
+### Extensiones
 
-## Actualmente se cuenta con las siguientes extensiones:
+Actualmente se cuenta con las siguientes extensiones:
 
 * [Nube de tags](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Integraci%C3%B3n-de-nube-de-etiquetas-con-CKAN)
 * [Metadatos adicionales](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Definici%C3%B3n-de-campos-adicionales-para-Conjuntos-de-Datos-y-Recursos-CKAN)
@@ -27,8 +27,8 @@ Extensiones
 * stats
 * googleanalytics
 
-## Instalación
+### Instalación
 
 Puesta en producción
 
-## Equipo técnico
+### Equipo técnico

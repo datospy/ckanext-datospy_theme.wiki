@@ -15,21 +15,21 @@ Actualmente se cuenta con las siguientes extensiones:
 * [Nube de tags](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Integraci%C3%B3n-de-nube-de-etiquetas-con-CKAN)
 * [Metadatos adicionales](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Definici%C3%B3n-de-campos-adicionales-para-Conjuntos-de-Datos-y-Recursos-CKAN)
 * [Autorización en CKAN](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Configuraci%C3%B3n-de-la-autorizaci%C3%B3n-en-CKAN)
-* harvester
+* [harvester](https://github.com/ckan/ckanext-harvest)
 * text_preview
 * recline_preview
 * datastore
-* disqus
+* [disqus](https://github.com/ckan/ckanext-disqus)
 * harvest
-* ckan_harvest
+* [ckan_harvest](https://github.com/ckan/ckanext-harvest)
 * pdf_preview
 * resource_proxy
 * stats
-* googleanalytics
+* [googleanalytics](https://github.com/ckan/ckanext-googleanalytics)
 
 ### Instalación
 
-[https://github.com/datospy/ckanext-datospy_theme/wiki/Puesta-en-producci%C3%B3n](Puesta en producción del servidor)
+[Puesta en producción del servidor](https://github.com/datospy/ckanext-datospy_theme/wiki/Puesta-en-producci%C3%B3n)
 
 ### Equipo técnico
 

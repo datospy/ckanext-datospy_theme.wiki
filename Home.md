@@ -15,8 +15,8 @@ Actualmente se cuenta con las siguientes extensiones:
 * [Nube de tags](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Integraci%C3%B3n-de-nube-de-etiquetas-con-CKAN)
 * [Metadatos adicionales](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Definici%C3%B3n-de-campos-adicionales-para-Conjuntos-de-Datos-y-Recursos-CKAN)
 * [Autorización en CKAN](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Configuraci%C3%B3n-de-la-autorizaci%C3%B3n-en-CKAN)
-* Harvester
-* Text_preview
+* harvester
+* text_preview
 * recline_preview
 * datastore
 * disqus

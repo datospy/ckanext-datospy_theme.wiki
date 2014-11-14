@@ -48,14 +48,14 @@ Instalacion
 4. Crear el directorio de acceso y un link simbólico al directorio de instalación 
   
 
-`mkdir -p ~/ckan/libsudo `
+`mkdir -p ~/ckan/libsudo`
 `ln -s ~/ckan/lib /usr/lib/ckan`
-`mkdir -p ~/ckan/etcsudo `
+`mkdir -p ~/ckan/etcsudo`
 `ln -s ~/ckan/etc /etc/ckan`
 
   
 
-5. Crear el entorno virtual de Python y activarlo. Tener en cuenta que cada vez que se trabaje con la plataforma se debe tener activado el entorno virtual. 
+5.Crear el entorno virtual de Python y activarlo. Tener en cuenta que cada vez que se trabaje con la plataforma se debe tener activado el entorno virtual. 
   
 
 `sudo mkdir -p /usr/lib/ckan/defaultsudo`
@@ -63,7 +63,7 @@ Instalacion
 `/usr/lib/ckan/default.` 
 `/usr/lib/ckan/default/bin/activate` 
 
-6. Instalar Ckan 2.2.1 y todas sus dependencias. 
+6.Instalar Ckan 2.2.1 y todas sus dependencias. 
 
 `pip install -e 'git+https://github.com/ckan/ckan.git@ckan-2.2.1#egg=ckan'`
 `pip install -r /usr/lib/ckan/default/src/ckan/requirements.txt`
@@ -74,13 +74,13 @@ Verificar el correcto funcionamiento:
 
 `/usr/lib/ckan/default/bin/activate`
 
-7. Crear el usuario y la base de datos postgres. Es importante anotar la contraseña seteada al usuario. 
+7.Crear el usuario y la base de datos postgres. Es importante anotar la contraseña seteada al usuario. 
 
 `sudo -u postgres createuser -S -D -R -P ckan_default`
 
 `sudo -u postgres createdb -O ckan_default ckan_default -E utf-8`
 
-8. Crear el archivo de configuración. Es importante recalcar que normalmente se tienen dos archivos de configuración, development.ini y production.ini, esto para el entorno de desarrollo y de producción respectivamente. El tutorial utilizará el archivo development.ini 
+8.Crear el archivo de configuración. Es importante recalcar que normalmente se tienen dos archivos de configuración, development.ini y production.ini, esto para el entorno de desarrollo y de producción respectivamente. El tutorial utilizará el archivo development.ini 
 
 `sudo mkdir -p /etc/ckan/defaultsudo chown -R whoami /etc/ckan/`
 `cd /usr/lib/ckan/default/src/ckan`

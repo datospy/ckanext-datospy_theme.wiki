@@ -24,14 +24,14 @@ Instalacion
 
   
 
-1. Actualizar la base de datos de paquetes de Ubuntu 
+1.Actualizar la base de datos de paquetes de Ubuntu 
   
 
 `sudo apt-get update`
 
   
 
-2. Instalar los paquetes requeridos  
+2.Instalar los paquetes requeridos  
   
 
 `sudo apt-get install python-dev postgresql libpq-dev python-pip python-virtualenv git-core openjdk-6-jdk solr-tomcat`
@@ -45,7 +45,7 @@ Instalacion
 
   
 
-4. Crear el directorio de acceso y un link simbólico al directorio de instalación 
+4.Crear el directorio de acceso y un link simbólico al directorio de instalación 
   
 
 `mkdir -p ~/ckan/libsudo`
@@ -86,19 +86,19 @@ Verificar el correcto funcionamiento:
 `cd /usr/lib/ckan/default/src/ckan`
 `paster make-config ckan /etc/ckan/default/development.ini`
 
-9. Editar el archivo de configuración con los datos de autenticación para la base de datos. 
+9.Editar el archivo de configuración con los datos de autenticación para la base de datos. 
 
 `vim /etc/ckan/default/development.ini`
 
 `sqlalchemy.url = postgresql://ckan_default:pass@localhost/ckan_default`
 
-10. Cada Ckan debe tener un site_id unico. Para esto editamos la siguiente linea del archivo development.ini 
+10.Cada Ckan debe tener un site_id unico. Para esto editamos la siguiente linea del archivo development.ini 
 
 `ckan.site_id=default`
 
   
 
-11. Crear el archivo de configuración para el Solr y reiniciar el servidor TomCat 
+11.Crear el archivo de configuración para el Solr y reiniciar el servidor TomCat 
 
 `sudo mv /etc/solr/conf/schema.xml /etc/solr/conf/schema.xml.bak`
 `sudo ln -s /usr/lib/ckan/default/src/ckan/ckan/config/solr/schema.xml /etc/solr/conf/schema.xml`
@@ -109,7 +109,7 @@ Verificar el correcto funcionamiento:
 
 curl  [http://localhost:8983/solr/](http://localhost:8983/solr/)
 
-12. Modificar la configuración del ckan para que utilice el servidor sorl 
+12.Modificar la configuración del ckan para que utilice el servidor sorl 
 
 `vim /etc/ckan/default/development.ini`
 
@@ -117,7 +117,7 @@ curl  [http://localhost:8983/solr/](http://localhost:8983/solr/)
 
   
 
-13. Crear las tablas en la base de datos 
+13.Crear las tablas en la base de datos 
 
 `cd /usr/lib/ckan/default/src/ckanpaster db init -c /etc/ckan/default/development.ini`
 
@@ -125,12 +125,12 @@ Debería aparecer el siguiente mensaje:
 
 `Initialising DB: SUCCESS.`
 
-14. Crear el link a who.ini 
+14.Crear el link a who.ini 
   
 
 `ln -s /usr/lib/ckan/default/src/ckan/who.ini /etc/ckan/default/who.ini`
 
-15. Verificar el funcionamiento de la plataforma, para esto se debe levantar un servidor de prueba con el siguiente comando 
+15.Verificar el funcionamiento de la plataforma, para esto se debe levantar un servidor de prueba con el siguiente comando 
   
 
 `cd /usr/lib/ckan/default/src/ckanpaster serve /etc/ckan/default/development.ini`

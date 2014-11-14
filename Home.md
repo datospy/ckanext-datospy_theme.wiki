@@ -29,6 +29,10 @@ Actualmente se cuenta con las siguientes extensiones:
 
 ### Instalación
 
-Puesta en producción
+[https://github.com/datospy/ckanext-datospy_theme/wiki/Puesta-en-producci%C3%B3n](Puesta en producción del servidor)
 
 ### Equipo técnico
+
+* Juan Bauer
+* Rodrigo Valdez
+* Gustavo Antunez

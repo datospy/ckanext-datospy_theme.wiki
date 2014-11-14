@@ -48,15 +48,20 @@ Instalacion
 4. Crear el directorio de acceso y un link simbólico al directorio de instalación 
   
 
-`mkdir -p ~/ckan/libsudo ln -s ~/ckan/lib /usr/lib/ckanmkdir -p ~/ckan/etcsudo ln -s ~/ckan/etc /etc/ckan`
+`mkdir -p ~/ckan/libsudo `
+`ln -s ~/ckan/lib /usr/lib/ckan`
+`mkdir -p ~/ckan/etcsudo `
+`ln -s ~/ckan/etc /etc/ckan`
 
   
 
 5. Crear el entorno virtual de Python y activarlo. Tener en cuenta que cada vez que se trabaje con la plataforma se debe tener activado el entorno virtual. 
   
 
-`sudo mkdir -p /usr/lib/ckan/defaultsudo chown whoami /usr/lib/ckan/defaultvirtualenv --no-site-packages`
-`/usr/lib/ckan/default. /usr/lib/ckan/default/bin/activate`
+`sudo mkdir -p /usr/lib/ckan/defaultsudo`
+`chown whoami /usr/lib/ckan/defaultvirtualenv --no-site-packages`
+`/usr/lib/ckan/default.` 
+`/usr/lib/ckan/default/bin/activate` 
 
 6. Instalar Ckan 2.2.1 y todas sus dependencias. 
 

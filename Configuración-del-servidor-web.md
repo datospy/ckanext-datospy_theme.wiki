@@ -33,16 +33,16 @@ Crear el archivo de configuración  para apache
 
 Crear un archivo de configuración apache en /etc/apache2/sites-available/ckan_default.conf, con el siguiente contenido:
 
-`<VirtualHost 127.0.0.1:8080>
-	ServerName default.ckanhosted.com
-	ServerAlias www.default.ckanhosted.com
+<VirtualHost 127.0.0.1:8080>
+	ServerName datos.org.py
+	ServerAlias www.datos.org.py
 
 	WSGIScriptAlias / /etc/ckan/default/apache.wsgi
 
 	# Pass authorization info on (needed for rest api).
 	WSGIPassAuthorization On
 
- 	# Deploy as a daemon (avoids conflicts between CKAN instances).
+	# Deploy as a daemon (avoids conflicts between CKAN instances).
 	WSGIDaemonProcess ckan_default display-name=ckan_default processes=2 threads=15
 
 	WSGIProcessGroup ckan_default
@@ -50,20 +50,22 @@ Crear un archivo de configuración apache en /etc/apache2/sites-available/ckan_d
 	ErrorLog /var/log/apache2/ckan_default.error.log
 	CustomLog /var/log/apache2/ckan_default.custom.log combined
 
-<Directory /etc/ckan/default/>
-	#Order deny,allow
-	#Allow from all
-	Options All
-	AllowOverride All
-	Require all granted
-</Directory>
+
+	<Directory /etc/ckan/default/>
+		#Order deny,allow
+		#Allow from all
+		Options All
+		AllowOverride All
+		Require all granted
+	</Directory>
 
 	<IfModule mod_rpaf.c>
-    	RPAFenable On
-    	RPAFsethostname On
-    	RPAFproxy_ips 127.0.0.1
+		RPAFenable On
+		RPAFsethostname On
+		RPAFproxy_ips 127.0.0.1
 	</IfModule>
-</VirtualHost>`
+</VirtualHost>
+
 
 
 Modificar el  archivo ports.conf del apache

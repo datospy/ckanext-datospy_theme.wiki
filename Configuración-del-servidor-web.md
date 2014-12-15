@@ -36,40 +36,38 @@ Crear un archivo de configuración apache en /etc/apache2/sites-available/ckan_d
 
 
 
-<VirtualHost 127.0.0.1:8080>
+	<VirtualHost 127.0.0.1:8080>
 
-	ServerName datos.org.py
-	ServerAlias www.datos.org.py
+		ServerName datos.org.py
+		ServerAlias www.datos.org.py
+		WSGIScriptAlias / /etc/ckan/default/apache.wsgi
 
-	WSGIScriptAlias / /etc/ckan/default/apache.wsgi
+		# Pass authorization info on (needed for rest api).
+		WSGIPassAuthorization On
 
-	# Pass authorization info on (needed for rest api).
-	WSGIPassAuthorization On
+		# Deploy as a daemon (avoids conflicts between CKAN instances).
+		WSGIDaemonProcess ckan_default display-name=ckan_default processes=2 threads=15
 
-	# Deploy as a daemon (avoids conflicts between CKAN instances).
-	WSGIDaemonProcess ckan_default display-name=ckan_default processes=2 threads=15
+		WSGIProcessGroup ckan_default
 
-	WSGIProcessGroup ckan_default
-
-	ErrorLog /var/log/apache2/ckan_default.error.log
-	CustomLog /var/log/apache2/ckan_default.custom.log combined
+		ErrorLog /var/log/apache2/ckan_default.error.log
+		CustomLog /var/log/apache2/ckan_default.custom.log combined
 
 
-	<Directory /etc/ckan/default/>
-		#Order deny,allow
-		#Allow from all
-		Options All
-		AllowOverride All
-		Require all granted
-	</Directory>
+		<Directory /etc/ckan/default/>
+			#Order deny,allow
+			#Allow from all
+			Options All
+			AllowOverride All
+			Require all granted
+		</Directory>
 
-	<IfModule mod_rpaf.c>
-		RPAFenable On
-		RPAFsethostname On
-		RPAFproxy_ips 127.0.0.1
-	</IfModule>
-
-</VirtualHost>
+		<IfModule mod_rpaf.c>
+			RPAFenable On
+			RPAFsethostname On
+			RPAFproxy_ips 127.0.0.1
+		</IfModule>
+	</VirtualHost>
 
 
 

@@ -33,7 +33,11 @@ Crear el archivo de configuración  para apache
 
 Crear un archivo de configuración apache en /etc/apache2/sites-available/ckan_default.conf, con el siguiente contenido:
 
+
+
+
 <VirtualHost 127.0.0.1:8080>
+
 	ServerName datos.org.py
 	ServerAlias www.datos.org.py
 
@@ -64,7 +68,9 @@ Crear un archivo de configuración apache en /etc/apache2/sites-available/ckan_d
 		RPAFsethostname On
 		RPAFproxy_ips 127.0.0.1
 	</IfModule>
+
 </VirtualHost>
+
 
 
 

@@ -4,9 +4,12 @@ Para la configuración e integración con drupal es necesario seguir los siguien
 
 2 - Seguir los pasos descritos en el README.md de https://github.com/datospy/portal
 
+
 3 - Modificar la configuración del apache que se habia creado para el ckan y quedaria de la siguiente manera:
 
-´<VirtualHost 127.0.0.1:8080>
+
+
+`<VirtualHost 127.0.0.1:8080>`
 
 	ServerName datos.org.py
 	ServerAlias www.datos.org.py
@@ -50,5 +53,6 @@ Para la configuración e integración con drupal es necesario seguir los siguien
 		RPAFenable On
 		RPAFsethostname On
 		RPAFproxy_ips 127.0.0.1
-	</IfModule>
-</VirtualHost>´
+	</IfModule>.0.0.1:8080>
+
+`</VirtualHost>`

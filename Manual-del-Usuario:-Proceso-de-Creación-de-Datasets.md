@@ -1,4 +1,4 @@
-Manual extraido de la wiki del manual del portal de gobierno datos.gov.py  
+Manual extraido de la [wiki](https://github.com/SENATICS/ckanext-opendatagovpy/wiki/Manual-del-Usuario:-Proceso-de-Creaci%C3%B3n-de-Datasets) del manual del portal de gobierno datos.gov.py  
 
 1.  [Introducción](#introducci%C3%B3n)
 2.  [Registro de Usuario](#registro-de-usuario)

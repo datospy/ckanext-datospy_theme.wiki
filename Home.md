@@ -29,7 +29,15 @@ Actualmente se cuenta con las siguientes extensiones:
 
 ### Instalación
 
-[Puesta en producción del servidor](https://github.com/datospy/ckanext-datospy_theme/wiki/Puesta-en-producci%C3%B3n)
+* [Puesta en producción del servidor](https://github.com/datospy/ckanext-datospy_theme/wiki/Puesta-en-producci%C3%B3n)  
+* [Configuración Adicional](https://github.com/datospy/ckanext-datospy_theme/wiki/Configuraci%C3%B3n-Adicional)  
+* [Configuración del servidor web](https://github.com/datospy/ckanext-datospy_theme/wiki/Configuraci%C3%B3n-del-servidor-web)     
+* [Integración con el portal(drupal)](https://github.com/datospy/ckanext-datospy_theme/wiki/Integraci%C3%B3n-con-el-portal(drupal))    
+
+### Manuales de usuario
+* [Manual del Administrador: Gestión de Usuarios y Datasets](https://github.com/datospy/ckanext-datospy_theme/wiki/Manual-del-Administrador:-Gesti%C3%B3n-de-Usuarios-y-Datasets)  
+* [Manual del Usuario: Proceso de Creación de Datasets](https://github.com/datospy/ckanext-datospy_theme/wiki/Manual-del-Usuario:-Proceso-de-Creaci%C3%B3n-de-Datasets)  
+* [MManual de administración de permisos](https://github.com/datospy/ckanext-datospy_theme/wiki/Manual-de-administraci%C3%B3n-de-permisos)  
 
 ### Equipo técnico
 

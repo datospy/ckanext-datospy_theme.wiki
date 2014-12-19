@@ -1,12 +1,13 @@
-### Bienvenidos a la Wiki del proyecto datospy
+# Bienvenidos a la Wiki del proyecto datospy
 
 Este proyecto corresponde a las extensiones desarrolladas para el Catálogo de Datos Abiertos de la Sociedad Civil del Paraguay. URL [http://datos.org.py](http://datos.org.py)
 
 Este tutorial esta basado en el tutorial de datos.gov.py. URL [https://github.com/SENATICS/ckanext-opendatagovpy/wiki](https://github.com/SENATICS/ckanext-opendatagovpy/wiki)
 
-### datos.org.py
+## datos.org.py
 
---agregar descripción del proyecto--
+Es el portal de datos abiertos del Paraguay.  
+Aquí la sociedad civil, la academia, las empresas y el gobierno disponen sus datos en formatos abiertos para usar, re-usar, y compartir de forma libre y gratuita.
 
 ### Extensiones
 

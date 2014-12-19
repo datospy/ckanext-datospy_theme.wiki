@@ -1,4 +1,4 @@
-# Manual de administración de permisos  
+
 
 
 ## Permisos de escribir en el blog  

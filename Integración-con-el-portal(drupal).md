@@ -55,3 +55,5 @@ Para la configuración e integración con drupal es necesario seguir los siguien
 		</IfModule>.0.0.1:8080>
 
 	</VirtualHost>
+
+![](https://raw.githubusercontent.com/datospy/ckanext-datospy_theme/master/poral-catalogo-datospy.png)

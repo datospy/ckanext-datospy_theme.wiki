@@ -57,3 +57,26 @@ Para la configuración e integración con drupal es necesario seguir los siguien
 	</VirtualHost>
 
 ![](https://raw.githubusercontent.com/datospy/ckanext-datospy_theme/master/poral-catalogo-datospy.png)
+
+
+
+4 - Integración de autenticacion entre CKAN y Drupal.Para lograr la integración agregar los siguientes parámentros al archivo de configuración:
+
+
+
+    ckanext.drupal7.domain = <The domain that Drupal is on>
+
+    ckanext.drupal7.sysadmin_role = <Drupal role that makes users sysadmins>
+
+    ckanext.drupal7.connection = <database connection string>
+
+
+Configuracion de Ejemplo::
+
+    ckanext.drupal7.domain = localhost
+    ckanext.drupal7.sysadmin_role = ckan admin
+    ckanext.drupal7.connection = postgresql://drupal:pass@localhost/drupal
+
+
+
+

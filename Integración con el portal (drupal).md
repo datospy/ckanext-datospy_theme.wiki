@@ -81,7 +81,9 @@ Configuracion de Ejemplo::
 5 -  Hacer un clone del repositorio de la extensión y agregarla a la lista de extensiones en el archivo de configuración.
     
 
-    git clone  https://github.com/datospy/ckanext-drupal7  
+    cd <path-to-ckan-extension>
+    git clone  https://github.com/datospy/ckanext-drupal7 
+ 
 
 
 

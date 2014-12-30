@@ -1,6 +1,6 @@
 # Proceso de instalación de la plataforma ckan destinada al catálogo de datos abiertos y el portal para la Sociedad Civil del Paraguay.
 
-El manual basado en la [documentación oficial ](http://docs.ckan.org/en/ckan-2.2/install-from-source.html)de la plataforma y el manual de instalacion de [datosparaguay.org.py](http://datosparaguay.org/xwiki/bin/view/CKAN_Guide/)(apuntar el de senatics)
+El manual basado en la [documentación oficial ](http://docs.ckan.org/en/ckan-2.2/install-from-source.html)de la plataforma y el manual de instalacion de [datosparaguay.org.py](http://datosparaguay.org/xwiki/bin/view/CKAN_Guide/)
 
   
 

@@ -110,20 +110,23 @@ parte del administrador de la misma.
 ![Inclusión de Usuario a
 Organización.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/Inclusión%20de%20Usuario%20a%20Organización.png)
 
+
+
 Un usuario puede añadirse a la organización mediante los siguentes
 pasos:
 
 **1.** En la página de la organización a la cual se desea agregar al
 usuario, presionar el botón "Administrar".
+![user\_create1.png](http://datos.org.py/datos/doc/org/3.png?width=800)
 
-![user\_create.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/Inclusi%C3%B3n%20de%20Usuario%20a%20Organizaci%C3%B3n.png?width=800)
+
 
 **2.** Se desplegará la página de administración de la organización en
 cuestión, donde pueden editarse los diferentes atributos de la misma.
 Para añadir un usuario a la organización, ingresar a la pestaña
 "Miembros".
 
-![user\_create1.png](http://datos.org.py/datos/doc/org/3.png?width=800)
+![user\_create1.png](http://datos.org.py/datos/doc/org/4.png?width=800)
 
 **3.** A continuación se desplegará la lista de miembros actuales de la
 organización con su respectivo rol. Los miembros de una organización
@@ -148,7 +151,6 @@ añadir a la organización no está registrado en CKAN, ingresar su
 dirección de correo electrónico en el campo correspondiente y presionar
 el botón "Agregar Miembro."
 
-![user\_create3.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/user_create3.png?width=800)
 
 CKAN enviará una dirección a la dirección de correo electrónico
 proveída, incluyendo un enlace para facilitar el registro del usuario.
@@ -159,7 +161,6 @@ dentro de la organización. De acuerdo al proceso planteado en este
 documento, para permitir al usuario crear datasets privados debe
 asignársele el rol de **editor**.
 
-![user\_create4.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/user_create4.png?width=800)
 
 Finalmente, presionar el botón "Agregar Miembro". Con esto se habrá
 añadido al usuario seleccionado a la organización.
@@ -183,12 +184,12 @@ seleccionar el dataset que se desea aprobar. Los datasets privados
 (pendientes de aprobación) se distinguen mediante una etiqueta de
 "Privado" y la figura de un candado*.*
 
-![approve\_dataset.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/approve_dataset.png?width=800)
+![approve\_dataset.png](http://datos.org.py/datos/doc/org/6.png?width=800)
 
 **2.** En la página del dataset, en la cual se presenta un resumen del
 mismo, presionar el botón "Administrar".
 
-![approve\_dataset1.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/approve_dataset1.png?width=800)
+![approve\_dataset1.png](http://datos.org.py/datos/doc/org/7.png?width=800)
 
 **3.** A continuación se desplegará la página de administración del
 dataset. Antes de aprobar el dataset, el administrador deberá verificar
@@ -200,7 +201,6 @@ los datos que se presentan en esta página.Esto incluye:
     recursos del dataset, los cuales pueden encontrarse bajo la pestaña
     de "Recursos".
 
-![approve\_dataset2.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/approve_dataset2.png?width=800)
 
 Una vez culminada la verificación del dataset y sus recursos, el
 administrador puede cambiar la visibilidad de "Privado" a "Público" y

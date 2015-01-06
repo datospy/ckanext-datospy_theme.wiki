@@ -83,7 +83,7 @@ siguientes pasos:
 enlace en el menú superior de CKAN, y presionar el botón "Agregar
 Organización".
 
-![org\_create.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/org_create.png?width=800)
+![org\_create.png](http://datos.org.py/datos/doc/org/1.png?width=800)
 
 **2.** Completar el formulario de nueva organización, el cual incluye
 los siguientes campos:
@@ -92,7 +92,7 @@ los siguientes campos:
 -   Descripción: un breve comentario acerca de la organización.
 -   Imagen: para utilizar como logo de la organización en el portal.
 
-![org\_create1.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/org_create1.png?width=800)
+![org\_create1.png](http://datos.org.py/datos/doc/org/2.png?width=800)
 
 Una vez completado el formulario de nueva organización, presionar el
 botón "Crear Organización" para completar el proceso de creación. Los
@@ -123,7 +123,7 @@ cuestión, donde pueden editarse los diferentes atributos de la misma.
 Para añadir un usuario a la organización, ingresar a la pestaña
 "Miembros".
 
-![user\_create1.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/user_create.png?width=800)
+![user\_create1.png](http://datos.org.py/datos/doc/org/3.png?width=800)
 
 **3.** A continuación se desplegará la lista de miembros actuales de la
 organización con su respectivo rol. Los miembros de una organización
@@ -138,7 +138,7 @@ pueden tener uno de los siguientes roles:
 -   **Miembro:**puede ver los datasets privados de la organización, pero
     no puede gestionar usuarios ni datasets.
 
-![user\_create2.png](http://datosparaguay.org/xwiki/bin/download/herramientas/aprobacion_dataset/user_create2.png?width=800)
+![user\_create2.png](http://datos.org.py/datos/doc/org/5.png?width=800)
 
 Presionar el botón "Agregar Miembro".
 

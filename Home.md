@@ -42,6 +42,6 @@ Actualmente se cuenta con las siguientes extensiones:
 
 ### Equipo técnico
 
-* Juan Bauer
-* Rodrigo Valdez
-* Gustavo Antunez
+* Juan Bauer - bauerpry@gmail.com
+* Rodrigo Valdez - rodri@girolabs.com
+* Gustavo Antunez - gustavoantunez@gmail.com

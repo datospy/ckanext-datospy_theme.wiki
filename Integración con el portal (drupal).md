@@ -56,8 +56,6 @@ Para la configuración e integración con drupal es necesario seguir los siguien
 
 	</VirtualHost>
 
-![](https://raw.githubusercontent.com/datospy/ckanext-datospy_theme/master/poral-catalogo-datospy.png)
-
 
 
 4 - Integración de autenticacion entre CKAN y Drupal.Para lograr la integración agregar los siguientes parámentros al archivo de configuración:

@@ -39,7 +39,7 @@ Actualmente se cuenta con las siguientes extensiones:
 ### Manuales de usuario
 * [Manual del Administrador: Gestión de Usuarios y Datasets](https://github.com/datospy/ckanext-datospy_theme/wiki/Manual-del-Administrador:-Gesti%C3%B3n-de-Usuarios-y-Datasets)  
 * [Manual del Usuario: Proceso de Creación de Datasets](https://github.com/datospy/ckanext-datospy_theme/wiki/Manual-del-Usuario:-Proceso-de-Creaci%C3%B3n-de-Datasets)  
-* [MManual de administración de permisos](https://github.com/datospy/ckanext-datospy_theme/wiki/Manual-de-administraci%C3%B3n-de-permisos)  
+* [Manual de administración de permisos](https://github.com/datospy/ckanext-datospy_theme/wiki/Manual-de-administraci%C3%B3n-de-permisos)  
 
 ### Equipo técnico
 
